@@ -2,7 +2,7 @@
 
 A head-to-head comparison of five image-classification approaches on the 101-class **Caltech-101** benchmark, from a raw-pixel k-nearest-neighbours baseline to pretrained CNNs and Vision Transformers, plus systematic ablations on image resolution, augmentation, optimizer, learning rate and classification-head design.
 
-**Author:** Radhika Sonthalia
+**Author:** Radhika Sonthalia  
 **Context:** Mini Project 1, graduate computer vision coursework at Harvard (Fall 2025). All experiments run in Google Colab.
 
 ---
