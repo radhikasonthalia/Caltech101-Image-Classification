@@ -5,6 +5,8 @@ A head-to-head comparison of five image-classification approaches on the 101-cla
 **Author:** Radhika Sonthalia  
 **Context:** Mini Project 1, graduate computer vision coursework at Harvard (Fall 2025). All experiments run in Google Colab.
 
+📄 **[Read the full report (PDF)](report/Report_Caltech101_Image_Classification.pdf)**
+
 ---
 
 ## Highlights
