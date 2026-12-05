@@ -1,0 +1,9 @@
+Metric,Value
+Accuracy,0.7196620583717358
+Top-5 Accuracy,0.8671274961597543
+Precision (macro avg),0.6231098110958302
+Recall (macro avg),0.5907852146338031
+F1 (macro avg),0.5816458615750134
+Precision (weighted avg),0.7354847174667875
+Recall (weighted avg),0.7196620583717358
+F1 (weighted avg),0.7118539793679718
